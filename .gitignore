@@ -1,0 +1,21 @@
+# Raw source screenshots (already extracted into docs/screenshots)
+output-ss/
+
+# Raw third-party dataset - too large for GitHub (162MB, exceeds 100MB limit)
+data/UNSW-NB15_1.csv
+UNSW-NB15_1.csv
+
+exclude/
+
+# Python
+__pycache__/
+*.pyc
+
+# Django
+db.sqlite3
+
+# Virtual environments
+venv/
+.venv/
+reqs_nids/
+env/

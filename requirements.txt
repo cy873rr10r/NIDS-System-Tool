@@ -1,0 +1,9 @@
+anomaly_detection
+scapy
+django_db
+django
+pandas
+# sklearn
+scikit-learn
+joblib
+elasticsearch

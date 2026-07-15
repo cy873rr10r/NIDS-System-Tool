@@ -1,0 +1,26 @@
+[
+    {
+        "description": "Possible SQL Injection Attempt",
+        "severity": "HIGH",
+        "conditions": {
+            "payload": "' OR 1=1--",
+            "dst_port": 80
+        }
+    },
+    {
+        "description": "SSH Brute Force Attempt",
+        "severity": "MEDIUM",
+        "conditions": {
+            "dst_port": 22,
+            "payload": "ssh"
+        }
+    },
+    {
+        "description": "Large ICMP Packet (Possible Ping Flood)",
+        "severity": "MEDIUM",
+        "conditions": {
+            "protocol": 1,
+            "length": { "gte": 1000 }
+        }
+    }
+]
